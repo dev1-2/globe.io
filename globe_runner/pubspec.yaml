@@ -1,0 +1,16 @@
+name: globe_runner
+description: A Dart reimplementation of the async TikTok runner for Globe (basic scheduler + proxy rotation + health endpoint).
+version: 0.1.0
+environment:
+  sdk: '>=2.18.0 <3.0.0'
+
+dependencies:
+  shelf: ^1.4.0
+  http: ^0.13.6
+  async: ^2.10.0
+  path: ^1.8.0
+  shelf_router: ^1.0.0
+  collection: ^1.17.0
+
+executables:
+  globe_runner: bin/main.dart
